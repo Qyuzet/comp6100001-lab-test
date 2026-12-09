@@ -5,6 +5,16 @@ Riki Awal Syahputra (2802471404)
 
 Code: [`ProblemA_IntrusionDetection/ProblemA_IntrusionDetection.ino`](ProblemA_IntrusionDetection/ProblemA_IntrusionDetection.ino)
 
+Tinkercad: https://www.tinkercad.com/things/lknI8jnQhBn-problem-a-intrusion-detection-system-riki-awal-syahputra
+
+## Tinkercad simulation
+
+Tested in Tinkercad. With the force sensor above 300 and the tilt sensor tilted, the system enters ALERT, the LED flashes, the buzzer pulses and the event is logged once to EEPROM.
+
+![Tinkercad circuit in ALERT state](tinkercad_circuit_alert.png)
+
+![Serial monitor output](tinkercad_serial_monitor.png)
+
 ## Circuit
 
 ![Circuit Problem A](circuit_problemA.svg)
